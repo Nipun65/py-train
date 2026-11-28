@@ -1,0 +1,11 @@
+__pycache__/
+node_modules/
+.next/
+.env*
+dataset.zip
+reviews_data/
+reviews.csv
+out/
+my-model/
+api/model/
+package-lock.json
